@@ -12,4 +12,5 @@ SIGN_TRANSLATIONS = {
     "Talking": "Говоря",
     "With": "С",
     "YouPlural": "Вас",
+    "Thirsty": "Жаден",
 }
